@@ -1,0 +1,40 @@
+.auth-body {
+ background-image: url("/public/images/signup-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+
+
+.signup-container {
+  background: rgba(0, 0, 0, 0.3);
+max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  text-align: center;
+  color: #f1f1f1;;
+ 
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.submit-button {
+  padding: 12px;
+  background: #87292D;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.submit-button:hover {
+  background: #87294D;
+}

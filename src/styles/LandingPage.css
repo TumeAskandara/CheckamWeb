@@ -1,0 +1,50 @@
+.landing-page {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero {
+  background: url('') center/cover no-repeat;
+  padding: 80px 20px;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 36px;
+}
+
+.hero-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  background: #87292D;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-btn:hover {
+  background: #87294D;
+}
+
+.recent-activities, .categories, .featured-locations, .customer-reviews {
+  margin-top: 40px;
+}
+
+.category-grid {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.category-btn {
+  padding: 10px;
+  border: 1px solid #8b0000;
+  color: #8b0000;
+  cursor: pointer;
+}
+
+.category-btn:hover {
+  background: #8b0000;
+  color: white;
+}

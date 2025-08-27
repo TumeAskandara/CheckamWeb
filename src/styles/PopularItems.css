@@ -1,0 +1,36 @@
+.popular-items {
+  padding: 20px;
+  background: #ffe6e6;
+}
+
+.items-list {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap; 
+}
+
+.item-card {
+  background: #ffe6e6;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  flex: 1 1 calc(33.333% - 30px); 
+  max-width: calc(33.333% - 30px); 
+  box-sizing: border-box; 
+}
+
+@media (max-width: 768px) {
+  .item-card {
+    flex: 1 1 calc(50% - 20px); 
+    max-width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 480px) {
+  .item-card {
+    flex: 1 1 100%; 
+    max-width: 100%; 
+  }
+}

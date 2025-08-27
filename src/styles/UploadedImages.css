@@ -1,0 +1,51 @@
+.uploaded-images {
+  text-align: center;
+  padding: 20px;
+}
+
+.image-container {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap; /* Makes it responsive */
+}
+
+.image-card {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 200px;
+}
+
+.image-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.status {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.status.Verified {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.status.PendingApproval {
+  background-color: #FFA500;
+  color:white;
+}
+
+.status.Unverified {
+  background-color: #FF0000;
+  color: white;
+}

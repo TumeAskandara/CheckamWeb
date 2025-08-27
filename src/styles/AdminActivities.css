@@ -1,0 +1,42 @@
+.recent-activities {
+  padding: 20px;
+}
+
+.activities {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap; 
+}
+
+.activity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 calc(33.333% - 30px); 
+  max-width: calc(33.333% - 30px); 
+  box-sizing: border-box; 
+}
+
+.activity p {
+  font-weight: bold;
+}
+
+.activity span {
+  font-size: 12px;
+  color: gray;
+}
+
+
+@media screen and (max-width: 768px) {
+  .activity {
+    flex: 1 1 calc(50% - 20px); 
+    max-width: calc(50% - 20px); 
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .activity {
+    flex: 1 1 100%; 
+    max-width: 100%; 
+  }
+}

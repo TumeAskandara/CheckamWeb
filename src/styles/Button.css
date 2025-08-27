@@ -1,0 +1,18 @@
+.btn {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+.btn-primary {
+  outline-style: groove;
+  background-color: #87292D;
+  color: white;
+}
+
+.btn-secondary {
+  outline-style: groove;
+  outline-color: #87292D;
+}

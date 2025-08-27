@@ -1,0 +1,23 @@
+.recent-activities {
+  padding: 20px;
+}
+
+.activities {
+  display: flex;
+  gap: 30px;
+}
+
+.activity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.activity p {
+  font-weight: bold;
+}
+
+.activity span {
+  font-size: 12px;
+  color: gray;
+}

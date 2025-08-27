@@ -1,0 +1,29 @@
+body{
+    background-color: #FEEAEA;
+}
+
+
+/* Business Profile */
+.business-profile {
+    text-align: center;
+    padding: 20px;
+}
+
+.business-profile h2 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Uploaded Images */
+.uploaded-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Services Offered */
+.services-offered {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}

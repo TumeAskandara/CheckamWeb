@@ -1,0 +1,54 @@
+.hero {
+  height: 80vh;
+  /* background-image: url("/public/images/mechanics.jpg");  */
+  background-image: url("/public/images/signup-bg.png"); 
+  background-size: cover; 
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center; 
+  text-align: center;
+  padding: 20px;
+}
+
+.hero > h1 {
+  font-size: 3rem;
+  color: #ffe6e6;
+  max-width: 80%;
+  margin-bottom: 20px; 
+}
+
+@media screen and (max-width: 1024px) {
+  .hero {
+    height: 60vh; 
+  }
+
+  .hero > h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .hero {
+    height: 50vh;
+  }
+
+  .hero > h1 {
+    font-size: 2rem;
+    max-width: 90%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .hero {
+    height: 40vh; 
+    padding: 10px;
+  }
+
+  .hero > h1 {
+    font-size: 1.8rem;
+    max-width: 95%;
+  }
+}

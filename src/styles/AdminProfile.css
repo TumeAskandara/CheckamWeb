@@ -1,0 +1,54 @@
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.admin-profile img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.admin-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-info button {
+  display: block;
+  margin: 5px 0;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.admin-info button:first-of-type {
+  background: #fff;
+  border: 1px solid black;
+}
+
+.admin-info button:last-of-type {
+  background: black;
+  color: white;
+}
+
+/* Media query for smaller screens */
+@media screen and (max-width: 768px) {
+  .admin-profile {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .admin-profile img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .admin-info button {
+    width: 100%;
+    margin: 10px 0;
+  }
+}
